@@ -1,0 +1,31 @@
+CURRENT HERO CLIP (since 21 Dec 2026): hero-montage-1080/720 (.mp4/.webm) + hero-montage-poster.webp
+- destination montage of nine Pexels-licensed clips; sources, creators and licence in LICENCE-hero-montage.txt.
+The clips described below are no longer used by the page (kept until the montage is signed off).
+
+Hero background video
+=====================
+Files:    public/video/hero.mp4 (H.264), public/video/hero.webm (VP9)
+Source:   "Drone Shot of a Beautiful Beach" by Taryn Elliott
+          https://www.pexels.com/video/drone-shot-of-a-beautiful-beach-5928011/
+          Original file: https://videos.pexels.com/video-files/5928011/5928011-hd_1920_1080_25fps.mp4
+          (served as 1280x720, 25 fps, 26.8 s, 6,874,373 bytes)
+Licence:  Pexels License - https://www.pexels.com/license/
+          "All photos and videos on Pexels are free to use. Attribution is not required.
+          You can modify the photos and videos from Pexels."
+          Restrictions include: don't sell unaltered copies, don't redistribute on other stock
+          platforms, don't imply endorsement, don't use as a trademark.
+Edits:    first 16 s, audio removed, re-encoded (H.264 CRF 27 / VP9 CRF 38), 1280 px wide.
+Checked:  frames at 1/7/13/19/25 s reviewed - no watermark, logos or identifiable people.
+Downloaded: 19 Dec 2026.
+
+
+Additional clip (currently not used by the page)
+================================================
+Files:    public/video/hero-lake.mp4 (H.264), public/video/hero-lake.webm (VP9),
+          public/images/hero-lake-poster.webp (first frame)
+Source:   "Aerial drone view over serene mountain lake" by K (@kelly) on Pexels
+          https://www.pexels.com/video/aerial-drone-view-over-serene-mountain-lake-33185358/
+          Original file: https://videos.pexels.com/video-files/33185358/14144057_2560_1440_24fps.mp4
+Licence:  Pexels License - https://www.pexels.com/license/ (free to use and modify, no attribution required)
+Edits:    1920 px, 16 s seamless loop (2 s cross-fade), audio removed. Downloaded 19 Dec 2026.
+Checked:  frames at 0.5/4/8/12/16/20 s - no watermark, logos or identifiable people.

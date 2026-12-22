@@ -1,0 +1,31 @@
+{
+  "name": "website-redesign",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "typecheck": "tsc -b",
+    "build": "tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir node_modules/.prerender --emptyOutDir && node scripts/prerender.mjs",
+    "images": "node scripts/gen-images.mjs",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "dev:vite": "vite"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "gsap": "^3.15.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "oxlint": "^1.97.0",
+    "typescript": "~7.0.2",
+    "vite": "^7.3.8"
+  }
+}

@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+.vite/
+vite.config.*.timestamp-*
+
+# Raw downloads kept locally for provenance (source zips, original stock clips, logs)
+_downloads/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+coverage/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+desktop.ini
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Design research: third-party screenshots, internal reference only (never commit)
+research/
+
+# Local backups and generated hero-video experiments
+/_backups/
+/_hero-montage/
+/_hero-montage-v2/
+/asp-website-2026-12-20c.zip

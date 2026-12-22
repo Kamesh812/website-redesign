@@ -1,0 +1,40 @@
+Hero reel (in use since 21 Dec 2026): hero-reel-1080.mp4/.webm, hero-reel-720.mp4/.webm, hero-reel-poster.webp
+  Re-cut from the montage below (same nine licensed Pexels clips, same grade, no new footage): 1.8 s from the
+  middle of each shot, 0.32 s dissolves, so each clip is on screen about 1.5 s; one seamless 13.32 s loop, 25 fps,
+  no audio. The hero-montage-* files below are kept but no longer used by the page.
+
+Top Destinations card photos (public/images/destinations/*.webp, 600x800): single frames from clips below -
+  uae = #1 Dubai, turkey = #2 Cappadocia, sri-lanka = #5 Nine Arches Bridge, thailand = #6 Pileh Lagoon,
+  maldives = #7 Maldives, kenya = #8 Masai Mara. Same Pexels License.
+
+When & Where phone screens (public/images/seasons/*.webp, 608x1080): single frames from clips #1 Dubai, #2 Cappadocia,
+  #4 Taj Mahal, #5 Nine Arches Bridge, #6 Pileh Lagoon, #7 Maldives, #8 Masai Mara, #9 Machu Picchu. Same Pexels License.
+
+Hero background montage (staged, not yet used by the page)
+==========================================================
+Files:      hero-montage-1080.mp4 (H.264), hero-montage-1080.webm (VP9)    1920x1080, 25 fps, 23.4 s, no audio
+            hero-montage-720.mp4  (H.264), hero-montage-720.webm  (VP9)    1280x720,  25 fps, 23.4 s, no audio
+            hero-montage-poster.webp (first frame, 1280x720)
+Built:      21 Dec 2026. 9 shots x 3.2 s source, 0.6 s dissolves, seamless loop (last frame leads into first),
+            light natural grade (contrast +4%, saturation +7%, slight warm highlights), light denoise for web.
+Licence:    Every clip is from Pexels under the Pexels License - https://www.pexels.com/license/
+            Free to use commercially, attribution not required, modification allowed. Restrictions: don't sell
+            unaltered copies, don't redistribute on other stock platforms, don't imply endorsement by people or
+            brands shown, don't use as a trademark. Each clip's page showed license "Pexels" when checked on 21 Dec 2026.
+Checked:    frames reviewed for watermarks, overlaid logos and identifiable faces - none found (people in the
+            Santorini, Taj Mahal and Nine Arches shots are small and not identifiable).
+
+#  Time in montage  Destination                     Pexels clip (ID)                                           Creator                         Source in-point
+1  0.0-2.6 s*       Dubai, UAE (Burj Khalifa)       https://www.pexels.com/video/skyline-of-dubai-at-sunrise-with-burj-khalifa-35972202/   Denys Gromov                    2.6-5.2 s
+2  2.0-5.2 s        Cappadocia, Turkey              https://www.pexels.com/video/spectacular-hot-air-balloons-over-cappadocia-32523858/    Ahmed (mutecevvil)              1.0-4.2 s
+3  4.6-7.8 s        Oia, Santorini, Greece          https://www.pexels.com/video/oia-flight-set-4-4-20663590/                              Dimitris Mourousiadis           14.5-17.7 s
+4  7.2-10.4 s       Taj Mahal, Agra, India          https://www.pexels.com/video/stunning-daytime-view-of-the-taj-mahal-38063500/          Vikas Kukna                     3.0-6.2 s
+5  9.8-13.0 s       Nine Arches Bridge, Ella, Sri Lanka  https://www.pexels.com/video/drone-view-of-train-on-nine-arches-bridge-sri-lanka-32629871/  Eslam Mohammed Abdelmaksoud  5.0-8.2 s
+6  12.4-15.6 s      Pileh Lagoon, Phi Phi, Thailand https://www.pexels.com/video/boats-sailing-at-pileh-lagoon-in-thailand-11719472/      Silent Sightseer                3.0-6.2 s
+7  15.0-18.2 s      Maldives (overwater villas)     https://www.pexels.com/video/resort-in-the-sea-4701090/                                Amos                            8.0-11.2 s
+8  17.6-20.8 s      Masai Mara, Kenya               https://www.pexels.com/video/zebras-grazing-in-a-field-at-masai-mara-national-reserve-kenya-14556448/  lifeofhicham Globetrotter Culture  4.0-7.2 s
+9  20.2-23.4 s      Machu Picchu, Peru              https://www.pexels.com/video/aerial-view-of-machu-picchu-in-cloudy-weather-29604765/   Lost Souls NV                   2.0-5.2 s
+   (* the Dubai shot's first 0.6 s plays as the last dissolve, so the loop has no seam)
+
+Not included: Bhutan - no authentic, licence-clear, 1080p footage of Bhutan (Tiger's Nest, Punakha, Thimphu) on Pexels
+(only a flag animation and one 720p festival clip with identifiable people). Pixabay was not reachable (403).
